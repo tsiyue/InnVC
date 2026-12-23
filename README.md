@@ -1,11 +1,9 @@
 # InnVC and InnSVC
 
-This repository contains the official implementation of the following papers:
+Official implementation of two papers:
 
-- **InnVC**: *High-Fidelity Video Compression Based on Invertible Neural Transform and Implicit Conditioning*,
-  Siyue Teng, Ho Man Kwan, Yuxuan Jiang, Fan Zhang, David Bull. [arXiv:2606.13957](https://arxiv.org/abs/2606.13957)
-- **InnSVC**: *Towards Fine-Grained Scalable Video Compression*,
-  Siyue Teng, Ge Gao, Fan Zhang, David Bull. IEEE VCIP 2026. [arXiv:2612.14173](https://arxiv.org/abs/2612.14173)
+- 📄 **InnVC**: [*High-Fidelity Video Compression Based on Invertible Neural Transform and Implicit Conditioning*](https://arxiv.org/abs/2606.13957)
+- 📄 **InnSVC**: [*Towards Fine-Grained Scalable Video Compression*](https://arxiv.org/abs/2612.14173), VCIP 2026 (🏆 Best Paper Award)
 
 InnVC overfits an invertible neural network to each video and entropy-codes the resulting latent, conditioned on
 features from an implicit neural field. InnSVC extends InnVC to fine-grained scalable coding: each video is coded into
